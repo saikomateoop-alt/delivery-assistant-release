@@ -12,10 +12,10 @@
       "versions": [
         {
           "version": "1.0",
-          "buildVersion": "37",
-          "date": "2026-12-26T09:13:00Z",
-          "downloadURL": "https://github.com/saikomateoop-alt/delivery-assistant-release/releases/download/v37/baedal.ipa",
-          "size": 2573731,
+          "buildVersion": "38",
+          "date": "2026-12-26T09:24:06Z",
+          "downloadURL": "https://github.com/saikomateoop-alt/delivery-assistant-release/releases/download/v38/baedal.ipa",
+          "size": 2573716,
           "minOSVersion": "17.0"
         }
       ],
