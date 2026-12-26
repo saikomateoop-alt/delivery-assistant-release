@@ -1,22 +1,29 @@
 {
   "name": "배달비서",
   "identifier": "com.lucky.deliveryassistant.source",
-  "apps": [{
-    "name": "배달비서",
-    "bundleIdentifier": "com.lucky.deliveryassistant",
-    "developerName": "Lucky",
-    "subtitle": "배달 음성 비서",
-    "localizedDescription": "배달 중 안 꺼지는 음성 비서",
-    "iconURL": "https://raw.githubusercontent.com/saikomateoop-alt/delivery-assistant-release/main/icon.png",
-    "versions": [{
-      "version": "1.0",
-      "buildVersion": "8",
-      "date": "2026-12-26T07:26:59Z",
-      "downloadURL": "https://github.com/saikomateoop-alt/delivery-assistant-release/releases/download/v1.0.8/baedal.ipa",
-      "size": 274443,
-      "minOSVersion": "17.0"
-    }],
-    "appPermissions": {"entitlements": [], "privacy": {}}
-  }],
+  "apps": [
+    {
+      "name": "배달비서",
+      "bundleIdentifier": "com.lucky.deliveryassistant",
+      "developerName": "Lucky",
+      "subtitle": "배달 음성 비서",
+      "localizedDescription": "배달 중 안 꺼지는 음성 비서",
+      "iconURL": "https://raw.githubusercontent.com/saikomateoop-alt/delivery-assistant-release/main/icon.png",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "14",
+          "date": "2026-12-26T07:56:26Z",
+          "downloadURL": "https://github.com/saikomateoop-alt/delivery-assistant-release/releases/download/v14/baedal.ipa",
+          "size": 282260,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    }
+  ],
   "news": []
 }
